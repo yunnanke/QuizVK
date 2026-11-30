@@ -1,0 +1,8 @@
+{
+  "CPU": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+  "PhysicalCores": 8,
+  "Logical": 16,
+  "PowerScheme": "GUID схемы питания: 381b4222-f694-41f0-9685-ff5bb260df2e  (Сбалансированная)",
+  "Background": "Background load not controlled; normal user session",
+  "Note": "Hardware queried after run on same computer"
+}
