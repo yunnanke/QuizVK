@@ -13,8 +13,7 @@ public static class AnswerScoringService
     {
         ArgumentNullException.ThrowIfNull(correctOptionIds);
 
-        if (questionPoints < 0)
-            throw new ArgumentOutOfRangeException(nameof(questionPoints));
+        ArgumentOutOfRangeException.ThrowIfNegative(questionPoints);
 
         var correct = correctOptionIds.ToArray();
         var selected = (selectedOptionIds ?? Array.Empty<int>()).ToArray();

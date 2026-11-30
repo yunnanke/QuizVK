@@ -1,0 +1,35 @@
+[
+  {
+    "args": [
+      "dotnet",
+      "build",
+      "D:\\quizzy\\tools\\ScoringQuality\\ScoringQuality.csproj",
+      "-c",
+      "Release",
+      "-t:Rebuild",
+      "-p:ErrorLog=D:\\quizzy\\tools\\ScoringQuality\\after.sarif"
+    ],
+    "exit": 0,
+    "stdout": "  Определение проектов для восстановления...\n  Все проекты обновлены для восстановления.\n  ScoringQuality -> D:\\quizzy\\tools\\ScoringQuality\\bin\\Release\\net8.0\\ScoringQuality.dll\n\nСборка успешно завершена.\n    Предупреждений: 0\n    Ошибок: 0\n\nПрошло времени 00:00:02.45\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "dotnet",
+      "D:\\quizzy\\tools\\ScoringQuality\\bin\\Release\\net8.0\\ScoringQuality.dll"
+    ],
+    "exit": 0,
+    "stdout": "PASS TC-SCORE-01: ����� ���������⭮��: �筮� ᮢ�������\nPASS TC-SCORE-02: ����⠭����: ���冷� �롮� �� �����\nPASS TC-SCORE-03: ����� �訡��: ��࠭ �� ���� �����\nPASS TC-SCORE-04: �࠭�� � ���������: ���� ��譨� ��ਠ��\nPASS TC-SCORE-05: �࠭��: ��� ��࠭��� ��ਠ�⮢\nPASS TC-SCORE-06: �����४�� ����: �㡫����騩�� �����䨪���\nPASS TC-SCORE-07: �����४⭠� ���䨣����: ��� �ࠢ��쭮�� ��ਠ��\nPASS TC-SCORE-08: �࠭�� ����ࠪ�: null �ࠪ����� ��� ������⢨� �롮�\nPASS TC-SCORE-09: expected ArgumentOutOfRangeException.\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "dotnet",
+      "D:\\quizzy\\tools\\ScoringQuality\\bin\\Release\\net8.0\\ScoringQuality.dll",
+      "--mutation-check"
+    ],
+    "exit": 0,
+    "stdout": "MUTATION KILLED by TC-SCORE-04: �࠭�� � ���������: ���� ��譨� ��ਠ��.\n",
+    "stderr": ""
+  }
+]

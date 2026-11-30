@@ -1,0 +1,16 @@
+{
+  "args": [
+    "dotnet",
+    "run",
+    "--project",
+    "D:\\quizzy\\tools\\ScoringQuality\\Metrics\\Metrics.csproj",
+    "-c",
+    "Release",
+    "--",
+    "D:\\quizzy\\tools\\ScoringQuality\\Score.before.txt",
+    "D:\\quizzy\\QuizMvp\\Services\\AnswerScoringService.cs"
+  ],
+  "exit": 0,
+  "stdout": "{\"path\":\"D:\\\\quizzy\\\\tools\\\\ScoringQuality\\\\Score.before.txt\",\"UniqueOperators\":21,\"UniqueOperands\":22,\"TotalOperators\":82,\"TotalOperands\":51,\"Vocabulary\":43,\"Length\":133,\"V\":721.6932123753791,\"D\":24.34090909090909,\"E\":17566.66887395525,\"B\":0.24056440412512636,\"CC\":8,\"Operators\":{\"{\":1,\".\":16,\"(\":16,\")\":16,\";\":6,\"if\":1,\"\\u003C\":2,\"throw\":1,\"new\":2,\"=\":3,\"??\":1,\"int\":1,\"\\u003E\":2,\"\\u0026\\u0026\":4,\"==\":3,\"=\\u003E\":2,\"return\":1,\",\":1,\"?\":1,\":\":1,\"}\":1},\"Operands\":{\"ArgumentNullException\":1,\"ThrowIfNull\":1,\"correctOptionIds\":2,\"questionPoints\":3,\"0\":3,\"ArgumentOutOfRangeException\":1,\"nameof\":1,\"var\":3,\"correct\":6,\"ToArray\":2,\"selected\":5,\"selectedOptionIds\":1,\"Array\":1,\"Empty\":1,\"isCorrect\":3,\"Length\":5,\"Distinct\":2,\"Count\":2,\"OrderBy\":2,\"id\":4,\"SequenceEqual\":1,\"AnswerScoreResult\":1}}\n{\"path\":\"D:\\\\quizzy\\\\QuizMvp\\\\Services\\\\AnswerScoringService.cs\",\"UniqueOperators\":19,\"UniqueOperands\":22,\"TotalOperators\":75,\"TotalOperands\":49,\"Vocabulary\":41,\"Length\":124,\"V\":664.3364485726424,\"D\":21.15909090909091,\"E\":14056.75530957114,\"B\":0.22144548285754748,\"CC\":7,\"Operators\":{\"{\":1,\".\":17,\"(\":14,\")\":14,\";\":6,\"=\":3,\"??\":1,\"\\u003C\":1,\"int\":1,\"\\u003E\":2,\"\\u0026\\u0026\":4,\"==\":3,\"=\\u003E\":2,\"return\":1,\"new\":1,\",\":1,\"?\":1,\":\":1,\"}\":1},\"Operands\":{\"ArgumentNullException\":1,\"ThrowIfNull\":1,\"correctOptionIds\":2,\"ArgumentOutOfRangeException\":1,\"ThrowIfNegative\":1,\"questionPoints\":2,\"var\":3,\"correct\":6,\"ToArray\":2,\"selected\":5,\"selectedOptionIds\":1,\"Array\":1,\"Empty\":1,\"isCorrect\":3,\"Length\":5,\"0\":2,\"Distinct\":2,\"Count\":2,\"OrderBy\":2,\"id\":4,\"SequenceEqual\":1,\"AnswerScoreResult\":1}}\n",
+  "stderr": ""
+}

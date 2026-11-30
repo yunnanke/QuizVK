@@ -3,6 +3,9 @@ name: Quizzy quality gate
 on:
   push:
   pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1"
 
 jobs:
   build-and-logic-tests:
@@ -19,3 +22,28 @@ jobs:
       - run: dotnet build QuizMvp.sln --no-restore --configuration Release
       - run: dotnet test QuizMvp.sln --no-build --configuration Release
       - run: dotnet run --project QuizMvp.LogicTests/QuizMvp.LogicTests.csproj --no-build --configuration Release
+
+  scoring-static-analysis:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.401
+      - run: dotnet build tools/ScoringQuality/ScoringQuality.csproj -c Release -t:Rebuild
+      - run: dotnet run --project tools/ScoringQuality/ScoringQuality.csproj -c Release --no-build
+      - run: dotnet run --project tools/ScoringQuality/ScoringQuality.csproj -c Release --no-build -- --mutation-check
+
+  extended-analysis:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.401
+      - run: dotnet build QuizMvp.sln -c Release -p:AnalysisLevel=latest-all
