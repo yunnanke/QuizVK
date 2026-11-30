@@ -1,0 +1,2 @@
+[AnswerScoringService.cs]
+dotnet_diagnostic.CA1512.severity = warning
